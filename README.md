@@ -1,4 +1,4 @@
-# FLAMES Game
+# FLAMES
 
 ## Live Demo
 
