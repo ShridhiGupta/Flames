@@ -18,9 +18,3 @@ python -m http.server 8000
 ```
 
 3. Open your browser to [`http://localhost:8000`](http://localhost:8000) and load `index.html`.
-
-### Notes
-
-- The command uses Python’s built-in HTTP server; no additional dependencies are required.
-- If port `8000` is already taken, change the last number to any free port (e.g., `python -m http.server 8080`) and update the URL accordingly.
-
