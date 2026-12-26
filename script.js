@@ -19,7 +19,7 @@ document.addEventListener('DOMContentLoaded', () => {
         'S': 'Siblings'
     };
 
-    // Event Listeners
+    
     predictBtn.addEventListener('click', calculateFlames);
     playAgainBtn.addEventListener('click', resetGame);
 
