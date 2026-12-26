@@ -1,5 +1,5 @@
 document.addEventListener('DOMContentLoaded', () => {
-    // DOM Elements
+    
     const name1Input = document.getElementById('name1');
     const name2Input = document.getElementById('name2');
     const predictBtn = document.getElementById('predictBtn');
